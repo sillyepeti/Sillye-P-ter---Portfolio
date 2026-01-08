@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content=" Sillye Péter">
+    <meta name="description" content="Ez az én kis oldalam">
+    <meta name="keywords" content="peti, balint, portfolio, elegge jo oldal, magaert beszel">
+    <title>Sillye Péter - Portfólió</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('hatter.jpeg'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #FFD700;
+            text-align: center;
+        }
+
+        .container {
+            background-color: rgba(0, 0, 0, 0.85);
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 40px;
+            border-radius: 15px;
+            border: 2px solid #FFD700;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+
+        
+        h1, h2 {
+            display: inline-block;
+            border: 3px solid #FFD700;
+            padding: 10px 30px;
+            margin-top: 30px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            font-size: 2.5em;
+            border-width: 4px;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 10px 0;
+            font-size: 1.1em;
+        }
+
+        .highlight {
+            font-weight: bold;
+            font-size: 1.2em;
+            text-shadow: 1px 1px 2px black;
+        }
+
+        .game-gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .game-card {
+            width: 200px;
+        }
+
+        .game-card img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border: 2px solid #FFD700;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .game-card img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px #FFD700;
+        }
+
+        .game-title {
+            margin-top: 5px;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sillye Péter</h1>
+
+        <hr style="border-color: #FFD700; width: 50%;">
+
+        <h2>Nyelvtudás</h2>
+        <p>
+            Az angol nyelv használata kifejezetten magas szinten megy, magabiztosan kommunikálok mind írásban, mind szóban, és könnyedén értem a komplex szövegeket is. Emellett tanulmányaim során 4 évet töltöttem a német nyelv elsajátításával, így rendelkezem a megfelelő alapokkal.
+        </p>
+
+        <h2>Iskolai Munkák és Projektek</h2>
+        <p>
+            Gimnáziumi éveim alatt aktívan részt vettem a közösségi élet szervezésében. Egyik legbüszkébb eredményem egy iskolai röplabda verseny teljes körű megszervezése és lebonyolítása volt. A rendezvényen nemcsak a szervezési feladatokat láttam el, hanem játékvezetőként (bíróként) is közreműködtem. A visszajelzések alapján minden résztvevő kiválóan érezte magát, és a verseny nagy sikert aratott.
+        </p>
+
+        <h2>Hobbijaim</h2>
+        
+        <p class="highlight">
+            🏐 Röplabda
+            <br>
+            <span style="font-size: 0.9em; font-weight: normal;">
+                Ez a kedvenc tevékenységem. Legjobb eredményem: Országos Bajnokság másodosztály.
+            </span>
+        </p>
+
+        <h3>Videójátékok</h3>
+        <p>Szabadidőmben szívesen kapcsolódom ki az alábbi játékokkal:</p>
+
+        <div class="game-gallery">
+            <div class="game-card">
+                <img src="csgo.jpg" alt="CS:GO">
+                <div class="game-title">CS:GO</div>
+            </div>
+
+            <div class="game-card">
+                <img src="warframe.png" alt="Warframe">
+                <div class="game-title">Warframe</div>
+            </div>
+
+            <div class="game-card">
+                <img src="raft.png" alt="Raft">
+                <div class="game-title">Raft</div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
